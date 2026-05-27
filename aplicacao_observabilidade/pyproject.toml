@@ -1,0 +1,14 @@
+[project]
+name = "search-observability-app"
+version = "1.0.0"
+description = "Aplicacao de busca com Strategy, OpenTelemetry e dashboard de monitoramento."
+requires-python = ">=3.10"
+dependencies = [
+  "opentelemetry-api>=1.25.0",
+  "opentelemetry-sdk>=1.25.0",
+  "opentelemetry-exporter-otlp>=1.25.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+

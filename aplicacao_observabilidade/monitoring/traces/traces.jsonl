@@ -1,0 +1,1368 @@
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x0f9aa02295e8ca071d802e163e438755",
+        "span_id": "0x2dbc0c4fab57ead3",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:19.526007Z",
+    "end_time": "2026-05-27T19:40:19.527748Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "linear",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000703-joao-florianopolis",
+        "search.found": true,
+        "search.index": 0,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.006100000973674469,
+        "search.preparation_ms": 0.0008999995770864189,
+        "search.search_ms": 0.003200000719516538
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x802ad936c85b51e8c5f7104bb60fb156",
+        "span_id": "0x4e7968a8ce1874ca",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:19.528114Z",
+    "end_time": "2026-05-27T19:40:19.528877Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "linear",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000832-ana-santos",
+        "search.found": true,
+        "search.index": 500,
+        "search.comparisons": 501,
+        "search.elapsed_ms": 0.020600000425474718,
+        "search.preparation_ms": 0.0005000001692678779,
+        "search.search_ms": 0.01869999869086314
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0xe954deeaa6f2f289e4ba703d7c503eae",
+        "span_id": "0xe6cffecf0f90880e",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:19.529088Z",
+    "end_time": "2026-05-27T19:40:19.530975Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "linear",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000660-elisa-sao-paulo",
+        "search.found": true,
+        "search.index": 999,
+        "search.comparisons": 1000,
+        "search.elapsed_ms": 0.06909999865456484,
+        "search.preparation_ms": 0.0005000001692678779,
+        "search.search_ms": 0.067299999500392
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x62879a34a07d16973297b6e0eef7cab3",
+        "span_id": "0x8cfb0130c55de55b",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:19.531330Z",
+    "end_time": "2026-05-27T19:40:19.532446Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "linear",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-999999-nao-encontrado",
+        "search.found": false,
+        "search.index": -1,
+        "search.comparisons": 1000,
+        "search.elapsed_ms": 0.03909999941242859,
+        "search.preparation_ms": 0.0005000001692678779,
+        "search.search_ms": 0.03769999966607429
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0xdb0aedb782db7523084001b5242f9434",
+        "span_id": "0xf10169a83c62be5a",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:19.532640Z",
+    "end_time": "2026-05-27T19:40:19.533562Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "binary",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000703-joao-florianopolis",
+        "search.found": true,
+        "search.index": 0,
+        "search.comparisons": 9,
+        "search.elapsed_ms": 0.24750000011408702,
+        "search.preparation_ms": 0.24110000049404334,
+        "search.search_ms": 0.005800000508315861
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x6c257ad15e4f7246d6f9092f2ce3705d",
+        "span_id": "0xac53040f37b40516",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:19.533728Z",
+    "end_time": "2026-05-27T19:40:19.534612Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "binary",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000832-ana-santos",
+        "search.found": true,
+        "search.index": 500,
+        "search.comparisons": 9,
+        "search.elapsed_ms": 0.21299999934853986,
+        "search.preparation_ms": 0.20940000104019418,
+        "search.search_ms": 0.003099999958067201
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0xb42de792ab418649081f764e14b83724",
+        "span_id": "0x487782b4b2d3d463",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:19.534774Z",
+    "end_time": "2026-05-27T19:40:19.535904Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "binary",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000660-elisa-sao-paulo",
+        "search.found": true,
+        "search.index": 999,
+        "search.comparisons": 9,
+        "search.elapsed_ms": 0.20949999998265412,
+        "search.preparation_ms": 0.20620000032067765,
+        "search.search_ms": 0.002800001311697997
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0xde3bd8280a9873bbb975560b33c004c3",
+        "span_id": "0x138e87c55393068f",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:19.536076Z",
+    "end_time": "2026-05-27T19:40:19.536930Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "binary",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-999999-nao-encontrado",
+        "search.found": false,
+        "search.index": -1,
+        "search.comparisons": 10,
+        "search.elapsed_ms": 0.21209999977145344,
+        "search.preparation_ms": 0.20850000146310776,
+        "search.search_ms": 0.002999999196617864
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x700cdb88d8b37d4d4fc6b61dbeee97de",
+        "span_id": "0x1e9ce71483603753",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:19.537081Z",
+    "end_time": "2026-05-27T19:40:19.537973Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "hash",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000703-joao-florianopolis",
+        "search.found": true,
+        "search.index": 0,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.08989999878394883,
+        "search.preparation_ms": 0.08780000098340679,
+        "search.search_ms": 0.0015000005078036338
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x10d3eb2b51467cd44d07a8c35b26782e",
+        "span_id": "0x8b7947960ad6286e",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:19.538130Z",
+    "end_time": "2026-05-27T19:40:19.538923Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "hash",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000832-ana-santos",
+        "search.found": true,
+        "search.index": 500,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.06100000064179767,
+        "search.preparation_ms": 0.05919999966863543,
+        "search.search_ms": 0.0012999989849049598
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x15017f6f3f2cfeaa0a08f6c220638ed3",
+        "span_id": "0xc6696b5d95fc4f3c",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:19.539080Z",
+    "end_time": "2026-05-27T19:40:19.539862Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "hash",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000660-elisa-sao-paulo",
+        "search.found": true,
+        "search.index": 999,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.059500000133994035,
+        "search.preparation_ms": 0.0579999996261904,
+        "search.search_ms": 0.0008999995770864189
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0xf80e88e5dc4b6a59b3b693c58e82af7b",
+        "span_id": "0xd452fc2a31a8d66a",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:19.540021Z",
+    "end_time": "2026-05-27T19:40:19.540881Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "hash",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-999999-nao-encontrado",
+        "search.found": false,
+        "search.index": -1,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.060799999118898995,
+        "search.preparation_ms": 0.0594000011915341,
+        "search.search_ms": 0.0008999995770864189
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0xbf786ef14c88fb313a84b95c1de889db",
+        "span_id": "0xfec2519d4e7bd0ec",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:34.442482Z",
+    "end_time": "2026-05-27T19:40:34.443553Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "linear",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000703-joao-florianopolis",
+        "search.found": true,
+        "search.index": 0,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.004400000761961564,
+        "search.preparation_ms": 0.0009000013960758224,
+        "search.search_ms": 0.002200000380980782
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0xd4c11451799acec92903368fd5d09e80",
+        "span_id": "0x53d27929e8423b2d",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:34.443844Z",
+    "end_time": "2026-05-27T19:40:34.444513Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "linear",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000832-ana-santos",
+        "search.found": true,
+        "search.index": 500,
+        "search.comparisons": 501,
+        "search.elapsed_ms": 0.019799999790848233,
+        "search.preparation_ms": 0.00039999940781854093,
+        "search.search_ms": 0.018200000340584666
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x750ee638e4a5ba214e20e8677e3171c0",
+        "span_id": "0xee2c210c49223930",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:34.444703Z",
+    "end_time": "2026-05-27T19:40:34.445423Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "linear",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000660-elisa-sao-paulo",
+        "search.found": true,
+        "search.index": 999,
+        "search.comparisons": 1000,
+        "search.elapsed_ms": 0.035400000342633575,
+        "search.preparation_ms": 0.00039999940781854093,
+        "search.search_ms": 0.03449999894655775
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0xb7271249d468bcf3fe73620b1918c069",
+        "span_id": "0x68fd8dcdcdc63165",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:34.445562Z",
+    "end_time": "2026-05-27T19:40:34.446208Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "linear",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-999999-nao-encontrado",
+        "search.found": false,
+        "search.index": -1,
+        "search.comparisons": 1000,
+        "search.elapsed_ms": 0.036100000215810724,
+        "search.preparation_ms": 0.00030000046535860747,
+        "search.search_ms": 0.03549999928509351
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x7337a61553da4af344cf5d9ac891de1c",
+        "span_id": "0xac4e761526c9830d",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:34.446346Z",
+    "end_time": "2026-05-27T19:40:34.447259Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "binary",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000703-joao-florianopolis",
+        "search.found": true,
+        "search.index": 0,
+        "search.comparisons": 9,
+        "search.elapsed_ms": 0.2316999998583924,
+        "search.preparation_ms": 0.22650000028079376,
+        "search.search_ms": 0.004499999704421498
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x194b5c500f1d75b9ce39bbec8ff1ff94",
+        "span_id": "0x599b503e4a8e8ee5",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:34.447418Z",
+    "end_time": "2026-05-27T19:40:34.448354Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "binary",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000832-ana-santos",
+        "search.found": true,
+        "search.index": 500,
+        "search.comparisons": 9,
+        "search.elapsed_ms": 0.20960000074410345,
+        "search.preparation_ms": 0.20589999985531904,
+        "search.search_ms": 0.0031999989005271345
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0xb4e37dc477c6b54a283f25873319bb7c",
+        "span_id": "0xf44cea398db84f42",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:34.448564Z",
+    "end_time": "2026-05-27T19:40:34.449553Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "binary",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000660-elisa-sao-paulo",
+        "search.found": true,
+        "search.index": 999,
+        "search.comparisons": 9,
+        "search.elapsed_ms": 0.21689999994123355,
+        "search.preparation_ms": 0.21300000116752926,
+        "search.search_ms": 0.003099999958067201
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x82b558978c9664c8ea146215250cc360",
+        "span_id": "0xbdaf89b624d7f2f5",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:34.449722Z",
+    "end_time": "2026-05-27T19:40:34.451135Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "binary",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-999999-nao-encontrado",
+        "search.found": false,
+        "search.index": -1,
+        "search.comparisons": 10,
+        "search.elapsed_ms": 0.31990000024961773,
+        "search.preparation_ms": 0.31490000037592836,
+        "search.search_ms": 0.00419999923906289
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x9fb34c193acf9955d4e387c1a6417524",
+        "span_id": "0xa272ccf4d46ac1ce",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:34.451381Z",
+    "end_time": "2026-05-27T19:40:34.452411Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "hash",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000703-joao-florianopolis",
+        "search.found": true,
+        "search.index": 0,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.0987999992503319,
+        "search.preparation_ms": 0.09619999946153257,
+        "search.search_ms": 0.0017000002117129043
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0xa2a97356c5ee5b15b557f1782fec2a07",
+        "span_id": "0xebee49b72f888a0f",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:34.452592Z",
+    "end_time": "2026-05-27T19:40:34.453346Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "hash",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000832-ana-santos",
+        "search.found": true,
+        "search.index": 500,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.06369999937305693,
+        "search.preparation_ms": 0.06130000110715628,
+        "search.search_ms": 0.0015999994502635673
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x33e0e382cca390d862ec4452677d4b44",
+        "span_id": "0xd95c8e6f87cf92e4",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:34.453498Z",
+    "end_time": "2026-05-27T19:40:34.454221Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "hash",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000660-elisa-sao-paulo",
+        "search.found": true,
+        "search.index": 999,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.060599999414989725,
+        "search.preparation_ms": 0.05919999966863543,
+        "search.search_ms": 0.0008999995770864189
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0xe31b0c238538994f04b822e5fe8979fd",
+        "span_id": "0x49a3f7349add845e",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:40:34.454366Z",
+    "end_time": "2026-05-27T19:40:34.455312Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "hash",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-999999-nao-encontrado",
+        "search.found": false,
+        "search.index": -1,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.059899999541812576,
+        "search.preparation_ms": 0.05860000055690762,
+        "search.search_ms": 0.0008999995770864189
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x951bd876a4ab81abfefc349e7ba9ca4a",
+        "span_id": "0x0ce03b689f57b333",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:46:39.466000Z",
+    "end_time": "2026-05-27T19:46:39.469285Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "linear",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000703-joao-florianopolis",
+        "search.found": true,
+        "search.index": 0,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.0032999996619764715,
+        "search.preparation_ms": 0.0005000001692678779,
+        "search.search_ms": 0.0017999991541728377
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x32755f04a2b21699bb3ac9741a40e547",
+        "span_id": "0xa7cd22892512726b",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:46:39.470313Z",
+    "end_time": "2026-05-27T19:46:39.471636Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "linear",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000832-ana-santos",
+        "search.found": true,
+        "search.index": 500,
+        "search.comparisons": 501,
+        "search.elapsed_ms": 0.039799999285605736,
+        "search.preparation_ms": 0.0010000003385357559,
+        "search.search_ms": 0.036499999623629265
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x27d61c79646753587654e5b7c5910788",
+        "span_id": "0x6d016f4291d2715e",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:46:39.471846Z",
+    "end_time": "2026-05-27T19:46:39.472579Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "linear",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000660-elisa-sao-paulo",
+        "search.found": true,
+        "search.index": 999,
+        "search.comparisons": 1000,
+        "search.elapsed_ms": 0.03730000025825575,
+        "search.preparation_ms": 0.00030000046535860747,
+        "search.search_ms": 0.03650000144261867
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x0face2f192a3f6bfd004ac883e62315c",
+        "span_id": "0x3224faa0b4de0bc0",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:46:39.472735Z",
+    "end_time": "2026-05-27T19:46:39.473546Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "linear",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-999999-nao-encontrado",
+        "search.found": false,
+        "search.index": -1,
+        "search.comparisons": 1000,
+        "search.elapsed_ms": 0.036499999623629265,
+        "search.preparation_ms": 0.00030000046535860747,
+        "search.search_ms": 0.03590000051190145
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x868f7b2e0b4c3f670c6e42001f237930",
+        "span_id": "0x9176c4fd4b69825f",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:46:39.473751Z",
+    "end_time": "2026-05-27T19:46:39.474869Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "binary",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000703-joao-florianopolis",
+        "search.found": true,
+        "search.index": 0,
+        "search.comparisons": 9,
+        "search.elapsed_ms": 0.25599999935366213,
+        "search.preparation_ms": 0.2500000009604264,
+        "search.search_ms": 0.005399999281507917
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x5992426a42f40646452b2d801a94c863",
+        "span_id": "0x5ca79d4923a10b1c",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:46:39.475038Z",
+    "end_time": "2026-05-27T19:46:39.475882Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "binary",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000832-ana-santos",
+        "search.found": true,
+        "search.index": 500,
+        "search.comparisons": 9,
+        "search.elapsed_ms": 0.20980000044801272,
+        "search.preparation_ms": 0.20619999850168824,
+        "search.search_ms": 0.003099999958067201
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x12e8b6076aec760e0231c8945ee8f5e2",
+        "span_id": "0xb3013158c78ef214",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:46:39.476024Z",
+    "end_time": "2026-05-27T19:46:39.476838Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "binary",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000660-elisa-sao-paulo",
+        "search.found": true,
+        "search.index": 999,
+        "search.comparisons": 9,
+        "search.elapsed_ms": 0.2038000002357876,
+        "search.preparation_ms": 0.20089999998162966,
+        "search.search_ms": 0.0024000000848900527
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x70d95def1520e06b2567950e75d361c2",
+        "span_id": "0x052b4c894f576b2c",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:46:39.477009Z",
+    "end_time": "2026-05-27T19:46:39.477860Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "binary",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-999999-nao-encontrado",
+        "search.found": false,
+        "search.index": -1,
+        "search.comparisons": 10,
+        "search.elapsed_ms": 0.20529999892460182,
+        "search.preparation_ms": 0.20190000032016542,
+        "search.search_ms": 0.00270000055024866
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x0779cbdbc44c8a43ada0e17e877cfce5",
+        "span_id": "0x4d6eb9680bcbdb42",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:46:39.477999Z",
+    "end_time": "2026-05-27T19:46:39.478768Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "hash",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000703-joao-florianopolis",
+        "search.found": true,
+        "search.index": 0,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.08909999996831175,
+        "search.preparation_ms": 0.08749999869905878,
+        "search.search_ms": 0.0010999992809956893
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x94b021a709272d266f2199771c2b7f4f",
+        "span_id": "0x3803e90f3430f088",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:46:39.478944Z",
+    "end_time": "2026-05-27T19:46:39.479759Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "hash",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000832-ana-santos",
+        "search.found": true,
+        "search.index": 500,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.07890000051702373,
+        "search.preparation_ms": 0.07660000119358301,
+        "search.search_ms": 0.0016999983927235007
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x958f0fc38738838f8faf26847750d6d0",
+        "span_id": "0x687eeaa7ba309247",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:46:39.479893Z",
+    "end_time": "2026-05-27T19:46:39.480692Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "hash",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-000660-elisa-sao-paulo",
+        "search.found": true,
+        "search.index": 999,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.05880000026081689,
+        "search.preparation_ms": 0.057499999456922524,
+        "search.search_ms": 0.0008999995770864189
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "search.execute",
+    "context": {
+        "trace_id": "0x56eb65381a32d18fbcde304a9ec3f42b",
+        "span_id": "0x71ae62e355339854",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-05-27T19:46:39.480831Z",
+    "end_time": "2026-05-27T19:46:39.481607Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "search.algorithm": "hash",
+        "search.dataset": "search_dataset.csv",
+        "search.input_size": 1000,
+        "search.target": "cliente-999999-nao-encontrado",
+        "search.found": false,
+        "search.index": -1,
+        "search.comparisons": 1,
+        "search.elapsed_ms": 0.058000001445179805,
+        "search.preparation_ms": 0.05710000004910398,
+        "search.search_ms": 0.0006000009307172149
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "search-observability-app"
+        },
+        "schema_url": ""
+    }
+}

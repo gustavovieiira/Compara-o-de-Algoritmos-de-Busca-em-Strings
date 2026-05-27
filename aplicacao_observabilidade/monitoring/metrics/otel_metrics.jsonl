@@ -1,0 +1,1722 @@
+{
+    "resource_metrics": [
+        {
+            "resource": {
+                "attributes": {
+                    "telemetry.sdk.language": "python",
+                    "telemetry.sdk.name": "opentelemetry",
+                    "telemetry.sdk.version": "1.42.1",
+                    "service.name": "search-observability-app"
+                },
+                "schema_url": ""
+            },
+            "scope_metrics": [
+                {
+                    "scope": {
+                        "name": "search_app",
+                        "version": "",
+                        "schema_url": "",
+                        "attributes": null
+                    },
+                    "metrics": [
+                        {
+                            "name": "search.executions",
+                            "description": "Numero de execucoes por algoritmo.",
+                            "unit": "",
+                            "data": {
+                                "data_points": [
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910819527340600,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910819527268300,
+                                                "span_id": 3295522563644975827,
+                                                "trace_id": 20741281578676902603419619169617020757
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779910819532265300,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "value": 1,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910819532246400,
+                                                "span_id": 10158714693445608795,
+                                                "trace_id": 130968431323436194353449153058620033715
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910819533423700,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910819533412200,
+                                                "span_id": 17366277809405869658,
+                                                "trace_id": 291157675515810089192862784361912570932
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779910819536806700,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "value": 1,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910819536796500,
+                                                "span_id": 1409213014993995407,
+                                                "trace_id": 295399344751784921303958771203789817027
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910819537805700,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910819537793600,
+                                                "span_id": 2205891992794183507,
+                                                "trace_id": 148940295780012048917621201938729048030
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779910819540748100,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "value": 1,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910819540735500,
+                                                "span_id": 15299568142282970730,
+                                                "trace_id": 329724011729811810283378662951230812027
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "aggregation_temporality": 2,
+                                "is_monotonic": true
+                            }
+                        },
+                        {
+                            "name": "search.duration_ms",
+                            "description": "Tempo total de execucao da busca.",
+                            "unit": "ms",
+                            "data": {
+                                "data_points": [
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910819527443600,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "count": 3,
+                                        "sum": 0.0958,
+                                        "bucket_counts": [
+                                            0,
+                                            3,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.0061,
+                                        "max": 0.0691,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.0691,
+                                                "time_unix_nano": 1779910819530667600,
+                                                "span_id": 16631792114175346702,
+                                                "trace_id": 310150797239992579951137143332684185262
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779910819532298600,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "count": 1,
+                                        "sum": 0.0391,
+                                        "bucket_counts": [
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.0391,
+                                        "max": 0.0391,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.0391,
+                                                "time_unix_nano": 1779910819532293700,
+                                                "span_id": 10158714693445608795,
+                                                "trace_id": 130968431323436194353449153058620033715
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910819533444500,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "count": 3,
+                                        "sum": 0.67,
+                                        "bucket_counts": [
+                                            0,
+                                            3,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.2095,
+                                        "max": 0.2475,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.2095,
+                                                "time_unix_nano": 1779910819535780700,
+                                                "span_id": 5221786005565330531,
+                                                "trace_id": 239499389456850245986461659773598709540
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779910819536828400,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "count": 1,
+                                        "sum": 0.2121,
+                                        "bucket_counts": [
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.2121,
+                                        "max": 0.2121,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.2121,
+                                                "time_unix_nano": 1779910819536824800,
+                                                "span_id": 1409213014993995407,
+                                                "trace_id": 295399344751784921303958771203789817027
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910819537826700,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "count": 3,
+                                        "sum": 0.21039999999999998,
+                                        "bucket_counts": [
+                                            0,
+                                            3,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.0595,
+                                        "max": 0.0899,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.0595,
+                                                "time_unix_nano": 1779910819539755400,
+                                                "span_id": 14297076541756821308,
+                                                "trace_id": 27921564888239421976657816434185047763
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779910819540773300,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "count": 1,
+                                        "sum": 0.0608,
+                                        "bucket_counts": [
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.0608,
+                                        "max": 0.0608,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.0608,
+                                                "time_unix_nano": 1779910819540769000,
+                                                "span_id": 15299568142282970730,
+                                                "trace_id": 329724011729811810283378662951230812027
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "aggregation_temporality": 2
+                            }
+                        },
+                        {
+                            "name": "search.found",
+                            "description": "Numero de buscas com alvo encontrado.",
+                            "unit": "",
+                            "data": {
+                                "data_points": [
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910819527477200,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910819527467000,
+                                                "span_id": 3295522563644975827,
+                                                "trace_id": 20741281578676902603419619169617020757
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910819533465000,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910819533461400,
+                                                "span_id": 17366277809405869658,
+                                                "trace_id": 291157675515810089192862784361912570932
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910819537847600,
+                                        "time_unix_nano": 1779910819541030600,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910819539765500,
+                                                "span_id": 14297076541756821308,
+                                                "trace_id": 27921564888239421976657816434185047763
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "aggregation_temporality": 2,
+                                "is_monotonic": true
+                            }
+                        }
+                    ],
+                    "schema_url": ""
+                }
+            ],
+            "schema_url": ""
+        }
+    ]
+}
+{
+    "resource_metrics": [
+        {
+            "resource": {
+                "attributes": {
+                    "telemetry.sdk.language": "python",
+                    "telemetry.sdk.name": "opentelemetry",
+                    "telemetry.sdk.version": "1.42.1",
+                    "service.name": "search-observability-app"
+                },
+                "schema_url": ""
+            },
+            "scope_metrics": [
+                {
+                    "scope": {
+                        "name": "search_app",
+                        "version": "",
+                        "schema_url": "",
+                        "attributes": null
+                    },
+                    "metrics": [
+                        {
+                            "name": "search.executions",
+                            "description": "Numero de execucoes por algoritmo.",
+                            "unit": "",
+                            "data": {
+                                "data_points": [
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910834443189800,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910834443127900,
+                                                "span_id": 18357324767184015596,
+                                                "trace_id": 254507873000673139541486975954761320923
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779910834446068700,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "value": 1,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910834446056300,
+                                                "span_id": 7565358864112431461,
+                                                "trace_id": 243451593738888634963431428483679043689
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910834447129800,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910834448214700,
+                                                "span_id": 6456842719234789093,
+                                                "trace_id": 33621994483627435930036239094217047956
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779910834450936700,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "value": 1,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910834450890100,
+                                                "span_id": 13668294809487930101,
+                                                "trace_id": 173741242042441244469966041706755048288
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910834452225100,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910834452204600,
+                                                "span_id": 11705643733397193166,
+                                                "trace_id": 212278215929514400640456562824974529828
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779910834455186200,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "value": 1,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910834455175400,
+                                                "span_id": 5306356591281144926,
+                                                "trace_id": 301875193261487205446273463621612304893
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "aggregation_temporality": 2,
+                                "is_monotonic": true
+                            }
+                        },
+                        {
+                            "name": "search.duration_ms",
+                            "description": "Tempo total de execucao da busca.",
+                            "unit": "ms",
+                            "data": {
+                                "data_points": [
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910834443290000,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "count": 3,
+                                        "sum": 0.0596,
+                                        "bucket_counts": [
+                                            0,
+                                            3,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.0044,
+                                        "max": 0.0354,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.0354,
+                                                "time_unix_nano": 1779910834445321100,
+                                                "span_id": 17162128616652421424,
+                                                "trace_id": 155597037124603519373586478842577514944
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779910834446091000,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "count": 1,
+                                        "sum": 0.0361,
+                                        "bucket_counts": [
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.0361,
+                                        "max": 0.0361,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.0361,
+                                                "time_unix_nano": 1779910834446087500,
+                                                "span_id": 7565358864112431461,
+                                                "trace_id": 243451593738888634963431428483679043689
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910834447148700,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "count": 3,
+                                        "sum": 0.6582,
+                                        "bucket_counts": [
+                                            0,
+                                            3,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.2096,
+                                        "max": 0.2317,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.2169,
+                                                "time_unix_nano": 1779910834449445000,
+                                                "span_id": 17603702576396128066,
+                                                "trace_id": 240442241495161511846291153821009296252
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779910834450979100,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "count": 1,
+                                        "sum": 0.3199,
+                                        "bucket_counts": [
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.3199,
+                                        "max": 0.3199,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.3199,
+                                                "time_unix_nano": 1779910834450972800,
+                                                "span_id": 13668294809487930101,
+                                                "trace_id": 173741242042441244469966041706755048288
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910834452252900,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "count": 3,
+                                        "sum": 0.22310000000000002,
+                                        "bucket_counts": [
+                                            0,
+                                            3,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.0606,
+                                        "max": 0.0988,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.0606,
+                                                "time_unix_nano": 1779910834454116400,
+                                                "span_id": 15662550213758784228,
+                                                "trace_id": 68958316751316347614985093595239631684
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779910834455208400,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "count": 1,
+                                        "sum": 0.0599,
+                                        "bucket_counts": [
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.0599,
+                                        "max": 0.0599,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.0599,
+                                                "time_unix_nano": 1779910834455204800,
+                                                "span_id": 5306356591281144926,
+                                                "trace_id": 301875193261487205446273463621612304893
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "aggregation_temporality": 2
+                            }
+                        },
+                        {
+                            "name": "search.found",
+                            "description": "Numero de buscas com alvo encontrado.",
+                            "unit": "",
+                            "data": {
+                                "data_points": [
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910834443322700,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910834444399800,
+                                                "span_id": 6040023271154531117,
+                                                "trace_id": 282798860503407460759583008536076000896
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910834447167900,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910834448247300,
+                                                "span_id": 6456842719234789093,
+                                                "trace_id": 33621994483627435930036239094217047956
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779910834452279400,
+                                        "time_unix_nano": 1779910834455621000,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779910834452275700,
+                                                "span_id": 11705643733397193166,
+                                                "trace_id": 212278215929514400640456562824974529828
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "aggregation_temporality": 2,
+                                "is_monotonic": true
+                            }
+                        }
+                    ],
+                    "schema_url": ""
+                }
+            ],
+            "schema_url": ""
+        }
+    ]
+}
+{
+    "resource_metrics": [
+        {
+            "resource": {
+                "attributes": {
+                    "telemetry.sdk.language": "python",
+                    "telemetry.sdk.name": "opentelemetry",
+                    "telemetry.sdk.version": "1.42.1",
+                    "service.name": "search-observability-app"
+                },
+                "schema_url": ""
+            },
+            "scope_metrics": [
+                {
+                    "scope": {
+                        "name": "search_app",
+                        "version": "",
+                        "schema_url": "",
+                        "attributes": null
+                    },
+                    "metrics": [
+                        {
+                            "name": "search.executions",
+                            "description": "Numero de execucoes por algoritmo.",
+                            "unit": "",
+                            "data": {
+                                "data_points": [
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779911199467940400,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779911199467779400,
+                                                "span_id": 927806843774284595,
+                                                "trace_id": 198199553787493351136538822110477929034
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779911199473356700,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "value": 1,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779911199473340300,
+                                                "span_id": 3613288369194142656,
+                                                "trace_id": 20836097960382351243871287157213770076
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779911199474696600,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779911199475774300,
+                                                "span_id": 6676477910055979804,
+                                                "trace_id": 119060714024143683223121900136104773731
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779911199477744600,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "value": 1,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779911199477734400,
+                                                "span_id": 372475546813557548,
+                                                "trace_id": 150002169152375546494208600461817373122
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779911199478570500,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779911199478559500,
+                                                "span_id": 5579600844884269890,
+                                                "trace_id": 9936998631245850388656915691238915301
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779911199481487300,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "value": 1,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779911199481475200,
+                                                "span_id": 8191593500760053844,
+                                                "trace_id": 115535850367513565352372191495222195243
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "aggregation_temporality": 2,
+                                "is_monotonic": true
+                            }
+                        },
+                        {
+                            "name": "search.duration_ms",
+                            "description": "Tempo total de execucao da busca.",
+                            "unit": "ms",
+                            "data": {
+                                "data_points": [
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779911199468173000,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "count": 3,
+                                        "sum": 0.0804,
+                                        "bucket_counts": [
+                                            0,
+                                            3,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.0033,
+                                        "max": 0.0398,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.0373,
+                                                "time_unix_nano": 1779911199472468400,
+                                                "span_id": 7854681556815868254,
+                                                "trace_id": 52951620888488152558323783823682242440
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779911199473386700,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "count": 1,
+                                        "sum": 0.0365,
+                                        "bucket_counts": [
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.0365,
+                                        "max": 0.0365,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.0365,
+                                                "time_unix_nano": 1779911199473381900,
+                                                "span_id": 3613288369194142656,
+                                                "trace_id": 20836097960382351243871287157213770076
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779911199474718100,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "count": 3,
+                                        "sum": 0.6696,
+                                        "bucket_counts": [
+                                            0,
+                                            3,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.2038,
+                                        "max": 0.256,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.2038,
+                                                "time_unix_nano": 1779911199476746300,
+                                                "span_id": 12898645065140728340,
+                                                "trace_id": 25134408781544842958104277209601078754
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779911199477763100,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "count": 1,
+                                        "sum": 0.2053,
+                                        "bucket_counts": [
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.2053,
+                                        "max": 0.2053,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.2053,
+                                                "time_unix_nano": 1779911199477759800,
+                                                "span_id": 372475546813557548,
+                                                "trace_id": 150002169152375546494208600461817373122
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779911199478587700,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "count": 3,
+                                        "sum": 0.22679999999999997,
+                                        "bucket_counts": [
+                                            0,
+                                            3,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.0588,
+                                        "max": 0.0891,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.0588,
+                                                "time_unix_nano": 1779911199480581100,
+                                                "span_id": 7529713633114231367,
+                                                "trace_id": 198797789550207487920176501301034669776
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": false
+                                        },
+                                        "start_time_unix_nano": 1779911199481506500,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "count": 1,
+                                        "sum": 0.058,
+                                        "bucket_counts": [
+                                            0,
+                                            1,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.058,
+                                        "max": 0.058,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.058,
+                                                "time_unix_nano": 1779911199481502900,
+                                                "span_id": 8191593500760053844,
+                                                "trace_id": 115535850367513565352372191495222195243
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "aggregation_temporality": 2
+                            }
+                        },
+                        {
+                            "name": "search.found",
+                            "description": "Numero de buscas com alvo encontrado.",
+                            "unit": "",
+                            "data": {
+                                "data_points": [
+                                    {
+                                        "attributes": {
+                                            "algorithm": "linear",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779911199468263000,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779911199472479300,
+                                                "span_id": 7854681556815868254,
+                                                "trace_id": 52951620888488152558323783823682242440
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "binary",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779911199474741200,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779911199475797500,
+                                                "span_id": 6676477910055979804,
+                                                "trace_id": 119060714024143683223121900136104773731
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "attributes": {
+                                            "algorithm": "hash",
+                                            "dataset": "search_dataset.csv",
+                                            "found": true
+                                        },
+                                        "start_time_unix_nano": 1779911199478607800,
+                                        "time_unix_nano": 1779911199481797300,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1779911199479666800,
+                                                "span_id": 4036325942563500168,
+                                                "trace_id": 197640270176722465650486111097194250063
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "aggregation_temporality": 2,
+                                "is_monotonic": true
+                            }
+                        }
+                    ],
+                    "schema_url": ""
+                }
+            ],
+            "schema_url": ""
+        }
+    ]
+}

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search Observability Dashboard</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fb;
+      --panel: #ffffff;
+      --text: #1f2937;
+      --muted: #64748b;
+      --line: #d9e1ec;
+      --blue: #2563eb;
+      --green: #059669;
+      --amber: #d97706;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    header {
+      padding: 28px 32px 20px;
+      border-bottom: 1px solid var(--line);
+      background: var(--panel);
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    h2 { margin: 0 0 14px; font-size: 18px; }
+    p { margin: 0; color: var(--muted); }
+    main {
+      display: grid;
+      gap: 18px;
+      padding: 22px 32px 40px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+    }
+    .card, .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+    }
+    .metric-label {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+    .metric-value {
+      font-size: 26px;
+      font-weight: 700;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 18px;
+    }
+    .bar-row {
+      display: grid;
+      grid-template-columns: 90px 1fr 90px;
+      gap: 10px;
+      align-items: center;
+      margin: 12px 0;
+      font-size: 14px;
+    }
+    .bar-track {
+      height: 14px;
+      background: #e8eef7;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--blue), var(--green));
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th, td {
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+    th { color: var(--muted); font-weight: 600; }
+    .number { text-align: right; font-variant-numeric: tabular-nums; }
+    .empty {
+      padding: 14px;
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-radius: 8px;
+      color: #9a3412;
+    }
+    @media (max-width: 760px) {
+      header, main { padding-left: 16px; padding-right: 16px; }
+      .bar-row { grid-template-columns: 72px 1fr; }
+      .bar-value { grid-column: 2; }
+      table { font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Search Observability Dashboard</h1>
+    <p>Monitoramento de tempo, execucoes, comparacoes e comportamento por algoritmo.</p>
+  </header>
+  <main>
+    
+    <section class="cards">
+      <div class="card"><div class="metric-label">Execucoes</div><div class="metric-value">48</div></div>
+      <div class="card"><div class="metric-label">Algoritmos</div><div class="metric-value">3</div></div>
+      <div class="card"><div class="metric-label">Datasets</div><div class="metric-value">1</div></div>
+      <div class="card"><div class="metric-label">Tempo medio total</div><div class="metric-value">0.1085 ms</div></div>
+    </section>
+    <section class="grid">
+      <div class="panel">
+        <h2>Tempo medio por algoritmo</h2>
+        <div class='bar-row'><div>binary</div><div class='bar-track'><div class='bar-fill' style='width: 100.00%'></div></div><div class='bar-value number'>0.2268 ms</div></div>
+<div class='bar-row'><div>hash</div><div class='bar-track'><div class='bar-fill' style='width: 30.33%'></div></div><div class='bar-value number'>0.0688 ms</div></div>
+<div class='bar-row'><div>linear</div><div class='bar-track'><div class='bar-fill' style='width: 13.15%'></div></div><div class='bar-value number'>0.0298 ms</div></div>
+      </div>
+      <div class="panel">
+        <h2>Numero de execucoes</h2>
+        <div class='bar-row'><div>binary</div><div class='bar-track'><div class='bar-fill' style='width: 100.00%'></div></div><div class='bar-value number'>16.0000 exec</div></div>
+<div class='bar-row'><div>hash</div><div class='bar-track'><div class='bar-fill' style='width: 100.00%'></div></div><div class='bar-value number'>16.0000 exec</div></div>
+<div class='bar-row'><div>linear</div><div class='bar-track'><div class='bar-fill' style='width: 100.00%'></div></div><div class='bar-value number'>16.0000 exec</div></div>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>Comparacao consolidada</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Algoritmo</th>
+            <th>Complexidade</th>
+            <th class="number">Execucoes</th>
+            <th class="number">Achou</th>
+            <th class="number">Tempo medio</th>
+            <th class="number">Preparacao</th>
+            <th class="number">Busca</th>
+            <th class="number">Comparacoes</th>
+          </tr>
+        </thead>
+        <tbody><tr><td>binary</td><td>O(log n) busca, O(n log n) preparacao</td><td class='number'>16</td><td class='number'>12</td><td class='number'>0.22683 ms</td><td class='number'>0.22256 ms</td><td class='number'>0.00366 ms</td><td class='number'>9.25</td></tr>
+<tr><td>hash</td><td>O(1) medio busca, O(n) preparacao</td><td class='number'>16</td><td class='number'>12</td><td class='number'>0.06879 ms</td><td class='number'>0.06717 ms</td><td class='number'>0.00110 ms</td><td class='number'>1.00</td></tr>
+<tr><td>linear</td><td>O(n)</td><td class='number'>16</td><td class='number'>12</td><td class='number'>0.02984 ms</td><td class='number'>0.00056 ms</td><td class='number'>0.02813 ms</td><td class='number'>625.50</td></tr></tbody>
+      </table>
+    </section>
+    <section class="panel">
+      <h2>Ultimas execucoes</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Quando</th>
+            <th>Algoritmo</th>
+            <th>Alvo</th>
+            <th>Encontrado</th>
+            <th class="number">Indice</th>
+            <th class="number">Tempo</th>
+            <th class="number">Comparacoes</th>
+          </tr>
+        </thead>
+        <tbody><tr><td>2026-05-27T19:46:39.480911+00:00</td><td>hash</td><td>cliente-999999-nao-encontrado</td><td>nao</td><td class='number'></td><td class='number'>0.05800 ms</td><td class='number'>1</td></tr>
+<tr><td>2026-05-27T19:46:39.479974+00:00</td><td>hash</td><td>cliente-000660-elisa-sao-paulo</td><td>sim</td><td class='number'>999</td><td class='number'>0.05880 ms</td><td class='number'>1</td></tr>
+<tr><td>2026-05-27T19:46:39.479052+00:00</td><td>hash</td><td>cliente-000832-ana-santos</td><td>sim</td><td class='number'>500</td><td class='number'>0.07890 ms</td><td class='number'>1</td></tr>
+<tr><td>2026-05-27T19:46:39.478110+00:00</td><td>hash</td><td>cliente-000703-joao-florianopolis</td><td>sim</td><td class='number'>0</td><td class='number'>0.08910 ms</td><td class='number'>1</td></tr>
+<tr><td>2026-05-27T19:46:39.477237+00:00</td><td>binary</td><td>cliente-999999-nao-encontrado</td><td>nao</td><td class='number'></td><td class='number'>0.20530 ms</td><td class='number'>10</td></tr>
+<tr><td>2026-05-27T19:46:39.476251+00:00</td><td>binary</td><td>cliente-000660-elisa-sao-paulo</td><td>sim</td><td class='number'>999</td><td class='number'>0.20380 ms</td><td class='number'>9</td></tr>
+<tr><td>2026-05-27T19:46:39.475272+00:00</td><td>binary</td><td>cliente-000832-ana-santos</td><td>sim</td><td class='number'>500</td><td class='number'>0.20980 ms</td><td class='number'>9</td></tr>
+<tr><td>2026-05-27T19:46:39.474037+00:00</td><td>binary</td><td>cliente-000703-joao-florianopolis</td><td>sim</td><td class='number'>0</td><td class='number'>0.25600 ms</td><td class='number'>9</td></tr>
+<tr><td>2026-05-27T19:46:39.472795+00:00</td><td>linear</td><td>cliente-999999-nao-encontrado</td><td>nao</td><td class='number'></td><td class='number'>0.03650 ms</td><td class='number'>1000</td></tr>
+<tr><td>2026-05-27T19:46:39.471909+00:00</td><td>linear</td><td>cliente-000660-elisa-sao-paulo</td><td>sim</td><td class='number'>999</td><td class='number'>0.03730 ms</td><td class='number'>1000</td></tr>
+<tr><td>2026-05-27T19:46:39.470425+00:00</td><td>linear</td><td>cliente-000832-ana-santos</td><td>sim</td><td class='number'>500</td><td class='number'>0.03980 ms</td><td class='number'>501</td></tr>
+<tr><td>2026-05-27T19:46:39.466045+00:00</td><td>linear</td><td>cliente-000703-joao-florianopolis</td><td>sim</td><td class='number'>0</td><td class='number'>0.00330 ms</td><td class='number'>1</td></tr>
+<tr><td>2026-05-27T19:40:34.454451+00:00</td><td>hash</td><td>cliente-999999-nao-encontrado</td><td>nao</td><td class='number'></td><td class='number'>0.05990 ms</td><td class='number'>1</td></tr>
+<tr><td>2026-05-27T19:40:34.453583+00:00</td><td>hash</td><td>cliente-000660-elisa-sao-paulo</td><td>sim</td><td class='number'>999</td><td class='number'>0.06060 ms</td><td class='number'>1</td></tr>
+<tr><td>2026-05-27T19:40:34.452694+00:00</td><td>hash</td><td>cliente-000832-ana-santos</td><td>sim</td><td class='number'>500</td><td class='number'>0.06370 ms</td><td class='number'>1</td></tr>
+<tr><td>2026-05-27T19:40:34.451512+00:00</td><td>hash</td><td>cliente-000703-joao-florianopolis</td><td>sim</td><td class='number'>0</td><td class='number'>0.09880 ms</td><td class='number'>1</td></tr>
+<tr><td>2026-05-27T19:40:34.450075+00:00</td><td>binary</td><td>cliente-999999-nao-encontrado</td><td>nao</td><td class='number'></td><td class='number'>0.31990 ms</td><td class='number'>10</td></tr>
+<tr><td>2026-05-27T19:40:34.448808+00:00</td><td>binary</td><td>cliente-000660-elisa-sao-paulo</td><td>sim</td><td class='number'>999</td><td class='number'>0.21690 ms</td><td class='number'>9</td></tr>
+<tr><td>2026-05-27T19:40:34.447652+00:00</td><td>binary</td><td>cliente-000832-ana-santos</td><td>sim</td><td class='number'>500</td><td class='number'>0.20960 ms</td><td class='number'>9</td></tr>
+<tr><td>2026-05-27T19:40:34.446604+00:00</td><td>binary</td><td>cliente-000703-joao-florianopolis</td><td>sim</td><td class='number'>0</td><td class='number'>0.23170 ms</td><td class='number'>9</td></tr></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
